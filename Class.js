@@ -7,18 +7,18 @@ pen.fillStyle = this.color;
 pen.fillRect(this.x,this.y,this.size,this.size)};
 function death(){
     if(this.health === 0){
-        isAlive = false
+        this.isAlive = false
     }
 function ground(){
     if(this.y >= CS - this.size){
-        grounded = true
+        this.grounded = true
         this.y = CS - this.size 
         this.health--
         this.vy = 0
         this.y = 0
     }
 gravity(){
-    if(!grounded){
+    if(!this.grounded){
     this.vy++
     this.y += this.vy
     }

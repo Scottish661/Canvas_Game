@@ -19,6 +19,7 @@ function play(item){
     item.draw()
     }
 function GameLoop(){
+pen.clearRect(0,0,CS,CS)
 player.forEach(play)
 requestAnimationFrame(GameLoop)}
 GameLoop()

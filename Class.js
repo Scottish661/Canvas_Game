@@ -1,25 +1,40 @@
 class Player {
 constructor(x,y,size,vy,health,isAlive,color){Object.assign(this,(
-{x,y,size,vy,health,isAlive,color}
+{x,y,size,vy,health,isAlive,grounded,color}
 ))}; 
 draw(){
 pen.fillStyle = this.color;
 pen.fillRect(this.x,this.y,this.size,this.size)};
+function death(){
+    if(this.health === 0){
+        isAlive = false
+    }
+function ground(){
+    if(this.y >= CS - this.size){
+        grounded = true
+        this.y = CS - this.size 
+        this.health--
+        this.vy = 0
+        this.y = 0
+    }
 gravity(){
+    if(!grounded){
     this.vy++
     this.y += this.vy
     }
+    }
 };
 const player = [
-new Player(20,20,20,0,1,true,"red")
+new Player(20,20,20,0,10,true,false,red")
     
-    ]
+    ];
 function play(item){
     item.gravity()
     item.draw()
     }
 function GameLoop(){
+if(isAlive){
 pen.clearRect(0,0,CS,CS)
 player.forEach(play)
-requestAnimationFrame(GameLoop)}
+requestAnimationFrame(GameLoop)}};
 GameLoop()

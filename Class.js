@@ -25,16 +25,18 @@ gravity(){
     }
 };
 const player = [
-new Player(20,20,20,0,10,true,false,red")
+new Player(20,20,20,0,10,true,false,"red")
     
     ];
-function play(item){
-    item.gravity()
-    item.draw()
+function update(N){
+if( player[N].isAlive){
+player[N].gravity();
+player[N].draw();
+    }
     }
 function GameLoop(){
-if(isAlive){
+if(player[N].isAlive){
 pen.clearRect(0,0,CS,CS)
-player.forEach(play)
+player.forEach(update(N))
 requestAnimationFrame(GameLoop)}};
 GameLoop()

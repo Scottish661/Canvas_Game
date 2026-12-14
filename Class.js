@@ -1,21 +1,24 @@
 class Player {
-constructor(x,y,size,color){Object.assign(this,(
-{x,y,size,color}
+constructor(x,y,size,vy,health,isAlive,color){Object.assign(this,(
+{x,y,size,vy,health,isAlive,color}
 ))}; 
 draw(){
 pen.fillStyle = this.color;
-pen.fillRect(this.x,this.y,this.size,this.size);
-    };
+pen.fillRect(this.x,this.y,this.size,this.size)};
+gravity(){
+    this.vy++
+    this.y += this.vy
+    }
 };
 const player = [
-new Player(20,20,20,"red")
+new Player(20,20,20,0,"red")
     
     ]
 function play(item){
+    item.gravity()
     item.draw()
     }
 function GameLoop(){
 player.forEach(play)
-requestAnimationFrame(GameLoop)
-}
+requestAnimationFrame(GameLoop)}
 GameLoop()

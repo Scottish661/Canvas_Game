@@ -41,6 +41,6 @@ player.draw();
 function GameLoop(){
 if(player[N].isAlive){
 pen.clearRect(0,0,CS,CS)
-player.forEach(update)
+N.forEach(update)
 requestAnimationFrame(GameLoop)}};
 GameLoop()

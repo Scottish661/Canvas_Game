@@ -1,5 +1,5 @@
 class Player {
-constructor(x,y,size,vy,health,isAlive,color){Object.assign(this,(
+constructor(x,y,size,vy,health,isAlive,grounded,color){Object.assign(this,(
 {x,y,size,vy,health,isAlive,grounded,color}
 ))}; 
 draw(){

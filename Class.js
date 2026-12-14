@@ -5,11 +5,11 @@ constructor(x,y,size,vy,health,isAlive,grounded,color){Object.assign(this,(
 draw(){
 pen.fillStyle = this.color;
 pen.fillRect(this.x,this.y,this.size,this.size)};
-function death(){
+ death(){
     if(this.health === 0){
         this.isAlive = false
     }
-function ground(){
+ ground(){
     if(this.y >= CS - this.size){
         this.grounded = true
         this.y = CS - this.size 

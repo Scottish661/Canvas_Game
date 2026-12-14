@@ -11,7 +11,7 @@ gravity(){
     }
 };
 const player = [
-new Player(20,20,20,0,"red")
+new Player(20,20,20,0,1,true,"red")
     
     ]
 function play(item){

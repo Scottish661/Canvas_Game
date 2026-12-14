@@ -9,6 +9,7 @@ pen.fillRect(this.x,this.y,this.size,this.size)};
     if(this.health === 0){
         this.isAlive = false
     }
+    }
  ground(){
     if(this.y >= CS - this.size){
         this.grounded = true
@@ -16,6 +17,7 @@ pen.fillRect(this.x,this.y,this.size,this.size)};
         this.health--
         this.vy = 0
         this.y = 0
+    }
     }
 gravity(){
     if(!this.grounded){

@@ -31,11 +31,11 @@ new Player(20,20,20,0,10,true,false,"red")
     
     ];
 function update(N){
-if( player[N].isAlive){
-player[N].gravity();
-player[N].ground();
-player[N].death();
-player[N].draw();
+if( player.isAlive){
+player.gravity();
+player.ground();
+player.death();
+player.draw();
     }
     }
 function GameLoop(){

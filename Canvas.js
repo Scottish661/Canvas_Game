@@ -1,0 +1,9 @@
+const canvas = document.querySelector("#canvas");
+canvas.style.border = "1px solid black";
+document.body.style.display = "flex";
+document.body.style.justifyContent = "center";
+document.body.style.alignItems = "center";
+const pen = canvas.getContext("2d");
+const CS = 512;
+canvas.width = CS;
+canvas.height = CS;

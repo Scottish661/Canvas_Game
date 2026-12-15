@@ -18,6 +18,9 @@ pen.fillRect(this.x,this.y,this.size,this.size)};
         this.vy = 0
         this.y = 0
     }
+    if(this.y < CS - this.size){
+        this.grounded = false
+        }
     }
 gravity(){
     if(!this.grounded){
@@ -26,21 +29,21 @@ gravity(){
     }
     }
 };
-const player = [
+const players = [
 new Player(20,20,20,0,10,true,false,"red")
     
     ];
 function update(N){
-if( player.isAlive){
-player.gravity();
-player.ground();
-player.death();
-player.draw();
+if( N.isAlive){
+N.gravity();
+N.ground();
+N.death();
+N.draw();
     }
     }
 function GameLoop(){
-if(player[N].isAlive){
+if(players.some(N => N.isAlive)){
 pen.clearRect(0,0,CS,CS)
-N.forEach(update)
+players.forEach(update)
 requestAnimationFrame(GameLoop)}};
 GameLoop()

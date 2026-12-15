@@ -6,6 +6,6 @@ document.body.style.alignItems = "center";
 document.body.style.height = "100vh";
 document.body.style.margin = "0";
 const pen = canvas.getContext("2d");
-const CS = 1000;
+const CS = 900;
 canvas.width = CS;
 canvas.height = CS;

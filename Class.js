@@ -30,7 +30,7 @@ gravity(){
     }
 };
 const players = [
-new Player(20,20,20,0,10,true,false,"red")
+new Player(20,20,20,0,2,true,false,"red")
     
     ];
 function update(N){

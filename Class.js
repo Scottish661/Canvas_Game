@@ -42,6 +42,7 @@ N.death();
     }
     }
 function GameLoop(){
+pen.clearRect(0,0,CS,CS)
 if(players.some(N => N.isAlive)){
 pen.clearRect(0,0,CS,CS)
 players.forEach(update)

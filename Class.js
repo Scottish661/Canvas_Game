@@ -37,8 +37,8 @@ function update(N){
 if( N.isAlive){
 N.gravity();
 N.ground();
-N.death();
 N.draw();
+N.death();
     }
     }
 function GameLoop(){
